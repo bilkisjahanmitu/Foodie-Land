@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foodie Land</title>
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- for fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body class="inter-font">
+  <header>
+    <!-- nav part -->
+    <nav class="max_width nav-part">
+      <div class="logo">
+        <img src="Foodieland_logo.png" alt="" />
+      </div>
+
+      <!-- nav menues -->
+      <div class="nav-menues">
+        <ul class="menues-list">
+          <li><a href="./index.html">Home</a></li>
+          <li><a href="./.html">Recipes</a></li>
+          <li><a href="">Blog</a></li>
+          <li><a href="">Contact</a></li>
+          <li><a href="">About us</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-social-icons">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+    </nav>
+
+    <hr class="nav_hr" />
+  </header>
+
+  <main>
+    <section class="hero-section max_width">
+      <div class="main-dish-description">
+        <!-- hot-recipe-button part -->
+        <div class="hot-recipe-part">
+          <div class="hot-recipe-img">
+            <img src="hero-hotRecipe-img.png" alt="" />
+          </div>
+
+          <p class="hot-recipe-des">Hot Recipes</p>
+        </div>
+
+        <h1 class="recipe-title">Spicy delicious <br />chicken wings</h1>
+
+        <p class="recipe-des">
+          Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod
+          tempor incididunt ut labore et dolore magna aliqut enim ad minim
+        </p>
+
+        <div class="time-recipe">
+          <!-- 1st time and recipe -->
+          <div class="time same-time-recipe">
+            <i class="fa-solid fa-stopwatch"></i>
+            <p class="time">30 Minutes</p>
+          </div>
+
+          <div class="recipe time same-time-recipe">
+            <i class="fa-solid fa-utensils"></i>
+            <p class="time">Chicken</p>
+          </div>
+        </div>
+
+        <div class="chef-img-name-btn">
+          <!-- chef profile -->
+          <div class="chef-img-name">
+            <div class="chef-img">
+              <img src="hero_profile.png" alt="" />
+            </div>
+
+            <div class="chef-name-sec">
+              <p class="chef-name">John Smith</p>
+              <p class="date gray-text">15 March 2022</p>
+            </div>
+          </div>
+
+          <button class="viewRecipes-button universal-btn">
+            View Recipes <i class="fa-solid fa-circle-play"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="hero_sec_img.png" alt="" />
+      </div>
+
+      <div class="badge">
+        <img src="heroBadge.png" alt="" />
+      </div>
+    </section>
+
+    <section class="categories max_width">
+      <div class="categories-txt-view-more-cat">
+        <p class="categories-txt">Categories</p>
+
+        <button class="categories-btn universal-btn">
+          View all categories
+        </button>
+      </div>
+      <div class="all-categories">
+        <div class="category-item">
+          <div class="category-image">
+            <img src="cat_breakfast.png" alt="" />
+          </div>
+          <h4 class="category-text-breakfast">Breakfast</h4>
+        </div>
+
+        <div class="category-item">
+          <div class="category-image">
+            <img src="cat_healthy (2).png" alt="" />
+          </div>
+          <h4 class="category-text-vegan">Vegan</h4>
+        </div>
+
+        <div class="category-item">
+          <div class="category-image">
+            <img src="meat.png" alt="" />
+          </div>
+          <h4 class="category-text-meat">Meat</h4>
+        </div>
+
+        <div class="category-item">
+          <div class="category-image">
+            <img src="desert.png" alt="" />
+          </div>
+          <h4 class="category-text-dessert">Dessert</h4>
+        </div>
+
+        <div class="category-item">
+          <div class="category-image">
+            <img src="lunch.png" alt="" />
+          </div>
+          <h4 class="category-text-lunch">Lunch</h4>
+        </div>
+
+        <div class="category-item">
+          <div class="category-image">
+            <img src="chocolate.png" alt="" />
+          </div>
+          <h4 class="category-text-chocolate">Chocolate</h4>
+        </div>
+      </div>
+    </section>
+    <section class="simple-tasty max_width">
+      <h2 class="simple-tasty-title">Simple and tasty recipes</h2>
+
+      <p class="simple-tasty-des gray-text">
+        Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod
+        tempor incididunt ut <br />
+        labore et dolore magna aliqut enim ad minim
+      </p>
+
+      <div class="simple-tasty-cards">
+        <!-- first card -->
+        <div class="card">
+          <img class="card-img" src="grid1_burger.png" alt="" />
+
+          <p class="card-title">Big and Juicy Wagyu Beef Cheeseburger</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Snack</p>
+            </div>
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img" src="grid1_fish.png" alt="" />
+
+          <p class="card-title">
+            Fresh Lime Roasted Salmon with Ginger Sauce
+          </p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Fish</p>
+            </div>
+          </div>
+
+          <div class="love-icon display">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img" src="grid1_pancake.png" alt="" />
+
+          <p class="card-title">
+            Strawberry Oatmeal Pancake with Honey Syrup
+          </p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Breakfast</p>
+            </div>
+          </div>
+
+          <div class="love-icon">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img" src="grid1_salad.png" alt="" />
+
+          <p class="card-title">Fresh and Healthy Mixed Mayonnaise Salad</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Healthy</p>
+            </div>
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img" src="grid1_meatball.png" alt="" />
+
+          <p class="card-title">Chicken Meatballs with Cream Cheese</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Meat</p>
+            </div>
+          </div>
+
+          <div class="love-icon">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card poster">
+          <img src="grid1_poster.png" alt="" />
+        </div>
+        <!-- ending of 6th card -->
+
+        <!-- 7th card -->
+        <div class="card">
+          <img class="card-img" src="grid1_fruit_pancake.png" alt="" />
+
+          <p class="card-title">Fruity Pancake with Orange & Blueberry</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Sweet</p>
+            </div>
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+        <!-- ending of 7th card -->
+
+        <!-- 8th card -->
+        <div class="card">
+          <img class="card-img" src="grid1_pot_chkn.png" alt="" />
+
+          <p class="card-title">The Best Easy One Pot Chicken and Rice</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Snack</p>
+            </div>
+          </div>
+
+          <div class="love-icon">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="card">
+          <img class="card-img" src="grid1_crmy_chkn.png" alt="" />
+
+          <p class="card-title">
+            The Creamiest Creamy Chicken and Bacon Pasta
+          </p>
+
+          <div class="time-recipe time-recipe-flex">
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Noodles</p>
+            </div>
+          </div>
+
+          <div class="love-icon">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    <section class="happy-chef max_width">
+      <!-- chef title, description, and btn  -->
+      <div class="chef-title-des-btn">
+        <p class="chef-title">Everyone can be a chef in their own kitchen</p>
+
+        <p class="chef-des gray-text">
+          Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod
+          tempor incididunt ut labore et dolore magna aliqut enim ad minim
+        </p>
+
+        <button class="viewRecipes-button universal-btn">Learn More</button>
+
+      </div>
+
+      <div class="chef-image">
+        <img src="chef_happy.png" alt="">
+
+
+        <div class="meat object-position">
+          <img src="chef_meat.png" alt="">
+        </div>
+
+        <div class="onion object-position">
+          <img src="chef_onion.png" alt="">
+        </div>
+
+
+        <div class="tomatoes object-position">
+          <img src="./image/chef_tomato.png" alt="">
+        </div>
+
+        <div class="healthy object-position">
+          <img src="chef_healthy.png" alt="">
+        </div>
+
+
+      </div>
+
+    </section>
+
+    <section class="whole-instagram">
+
+      <div class="instagram max_width">
+        <h2 class="instagram-title">Check out @foodieland on Instagram</h2>
+
+        <p class="instagram-des gray-text">
+          Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore
+          <br> magna aliqut enim ad minim
+        </p>
+
+        <div class="instagram-cards">
+
+          <img src="instagram1.png" alt="">
+
+          <img src="instagram2.png" alt="">
+
+          <img src="instagram3.png" alt="">
+
+          <img src="instagram4.png" alt="">
+
+        </div>
+
+        <button class="viewRecipes-button universal-btn">Learn More</button>
+
+      </div>
+
+    </section>
+
+    <section class="delicious-section max_width">
+
+      <div class="delicious-title-des">
+        <h2 class="delicious-title">Try this delicious recipe <br> to make your day
+        </h2>
+
+        <p class="delicious-des gray-text">
+          Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod
+          tempor <br /> incididunt ut
+          labore et dolore magna aliqut enim ad minim
+        </p>
+      </div>
+
+
+      <div class="delicious-cards">
+        <!-- first card -->
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious1.png" alt="" />
+
+          <p class="delicious-card-title">Mixed Tropical Fruit Salad with Superfood Boosts </p>
+
+          <div class="time-recipe time-recipe-flex">
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Healthy</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicios2.png" alt="" />
+
+          <p class="delicious-card-title">Big and Juicy Wagyu Beef Cheeseburger</p>
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Western</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon ">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious3.png" alt="" />
+
+          <p class="delicious-card-title">Healthy Japanese Fried Rice with Asparagus</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Healthy</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon ">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious1.png" alt="" />
+
+          <p class="delicious-card-title">Cauliflower Walnut Vegetarian Taco Meat</p>
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Eastern</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon ">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious5.png" alt="" />
+
+          <p class="delicious-card-title">HealthyRainbow Chicken Salad with </p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Healthy</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious6.png" alt="" />
+
+          <p class="delicious-card-title">Barbeque Spicy Sandwiches with Chips </p>
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Snack</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon ">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious7.png" alt="" />
+
+          <p class="delicious-card-title">Firecracker Vegan Lettuce Wraps - Spicy!</p>
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Seafood</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon ">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+        <div class="delicious-card">
+          <img class="delicious-card-img" src="delicious8.png" alt="" />
+
+          <p class="delicious-card-title">Chicken Ramen Soup with Mushroom</p>
+
+          <div class="time-recipe time-recipe-flex">
+            <!-- 1st time and recipe -->
+            <div class="time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-stopwatch"></i>
+              <p class="time">30 Minutes</p>
+            </div>
+
+            <div class="recipe time same-time-recipe simple-tasty-btns">
+              <i class="fa-solid fa-utensils"></i>
+              <p class="time">Japanese</p>
+            </div>
+          </div>
+
+          <div class="delicious-love-icon love-icon display_none">
+            <img src="love_no_heart.png" alt="" />
+          </div>
+
+          <div class="delicious-love-icon love-icon display">
+            <img src="love_icon_heart.png" alt="" />
+          </div>
+        </div>
+
+
+      </div>
+
+
+    </section>
+
+    <section class="deliciousness-inbox-card max_width">
+
+      <h2 class="deliciousness-title">Deliciousness to your inbox</h2>
+
+      <p class="deleciousness-des gray-text">
+        Lorem ipsum dolor sit amet, consectetuipisicing elit, sed do eiusmod tempor <br> incididunt ut labore et dolore
+        magna aliqut enim ad minim
+      </p>
+
+      <!-- email address inbox and button -->
+      <div class="email-address-place-btn">
+        <p class="email-address-place gray-text">
+          Your email address...
+        </p>
+
+        <button class="viewRecipes-button universal-btn subscribe-btn">Subscribe</button>
+        <div class="deliciousness-absolute-img deliciousness-absolute-img1">
+          <img src="inbox_img2.png" alt="">
+        </div>
+
+        <div class="deliciousness-absolute-img deliciousness-absolute-img2">
+          <img src="inbox_img1.png" alt="">
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <footer class="max_width">
+    <!-- logo -->
+    <div class="footer-logo ">
+      <img src="Foodieland_logo.png" alt="">
+    </div>
+
+    <ul class="footer-list">
+      <li><a href="./recipe.html"> Recipes</a></li>
+      <li><a href="">Blog</a></li>
+      <li><a href="">Contact</a></li>
+      <li><a href="">About us</a></li>
+    </ul>
+
+
+    <p class="footer-des gray-text">
+      Lorem ipsum dolor sit amet, consectetuipisicing elit,
+    </p>
+
+    <hr>
+
+    <div class="copy-right-social-icons">
+      <p class="copy-right gray-text">
+        &copy; 2020 Flowbase. Powered by <span class="orange-text">Webflow</span>
+      </p>
+
+      <div class="social-icons ">
+        <i class="fa-brands fa-facebook-f"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-instagram"></i>
+      </div>
+
+    </div>
+  </footer>
+</body>
+
+</html>
